@@ -16,7 +16,7 @@ export default function ContactForm() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log(formData);
+    window.alert("Démonstration uniquement. Aucun message envoyé.");
     // Logique d'envoi ici
   };
 
